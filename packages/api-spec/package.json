@@ -1,0 +1,14 @@
+{
+  "name": "@health-app/api-spec",
+  "scripts": {
+    "generate": "npm-run-all generate:*",
+    "generate:client": "openapi-typescript openapi.yaml -o generated/client/types.ts",
+    "generate:fetch": "openapi-fetch openapi.yaml -o generated/client/",
+    "generate:server": "openapi-typescript openapi.yaml -o generated/server/types.ts"
+  },
+  "devDependencies": {
+    "openapi-typescript": "6.7.0",
+    "openapi-fetch": "0.8.0",
+    "npm-run-all": "4.1.5"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "health-app2",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build check-types",
+    "generate": "pnpm --filter api-spec generate",
+    "dev:all": "pnpm generate && turbo run dev"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.1.4",
+    "turbo": "2.5.5"
+  },
+  "packageManager": "pnpm@10.8.0",
+  "engines": {
+    "npm": "use pnpm please!",
+    "yarn": "use pnpm please!",
+    "pnpm": ">=10.8.0"
+  }
+}
